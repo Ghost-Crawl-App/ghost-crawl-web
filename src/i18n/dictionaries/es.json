@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "title": "GhostCrawl — Web scraping con IA desde tu terminal",
+    "description": "GhostCrawl convierte cualquier sitio en datos estructurados con scraping asistido por IA. Instálalo en local y extrae con lenguaje natural."
+  },
+  "nav": {
+    "quickStart": "Inicio rápido",
+    "features": "Qué hace",
+    "useCases": "Casos de uso",
+    "guidelines": "Buenas prácticas",
+    "github": "Ver en GitHub"
+  },
+  "hero": {
+    "badge": "Web scraping con IA de código abierto",
+    "title": "GhostCrawl",
+    "subtitle": "Web scraping asistido por IA sin salir de la terminal",
+    "description": "GhostCrawl te ayuda a obtener páginas, entender la estructura y exportar JSON limpio: ideal para investigación, enriquecimiento y automatización.",
+    "ctaQuickStart": "Ir al inicio rápido",
+    "ctaGithub": "Ver repositorio en GitHub"
+  },
+  "quickStart": {
+    "title": "Inicio rápido",
+    "step1Title": "Terminal — Paso 1",
+    "step1Label": "Instala la CLI",
+    "step2": "Paso 2:",
+    "step2Command": "ghostcrawl init",
+    "step2Hint": "Configura tu entorno y credenciales.",
+    "step3": "Paso 3:",
+    "step3Command": "ghostcrawl https://example.com -md",
+    "step3Hint": "Ejecuta un scraping básico con salida tipo markdown.",
+    "copyCommand": "Copiar comando de instalación",
+    "copiedCommand": "Copiado"
+  },
+  "features": {
+    "title": "¿Qué hace?",
+    "items": [
+      {
+        "title": "Extracción estructurada",
+        "body": "Convierte HTML complejo en campos predecibles con prompts y esquemas que tú defines."
+      },
+      {
+        "title": "Flujo centrado en terminal",
+        "body": "Quédate en la shell: scripts, CI y notebooks locales se integran sin un panel alojado."
+      },
+      {
+        "title": "Refinamiento iterativo",
+        "body": "Ajusta selectores y prompts hasta que la carga coincida con lo que esperan tus sistemas."
+      },
+      {
+        "title": "Ejecución consciente de privacidad",
+        "body": "Lanza scrapings en tu máquina cuando necesitas entornos air-gap o compatibles con cumplimiento."
+      }
+    ]
+  },
+  "useCases": {
+    "title": "Casos de uso",
+    "ecommerce": {
+      "title": "Scraping de catálogo e-commerce",
+      "body": "Recopila SKU, precios, disponibilidad y URLs de medios en tiendas para monitoreo o feeds.",
+      "windowTitle": "Salida — Catálogo de productos"
+    },
+    "contacts": {
+      "title": "Datos de contacto en sitios web",
+      "body": "Normaliza correos, teléfonos, redes y direcciones desde sitios de marketing o directorios.",
+      "windowTitle": "Salida — Grafo de contacto"
+    }
+  },
+  "guidelines": {
+    "title": "Scraping responsable",
+    "intro": "Respeta sitios y personas. Leyes y términos varían: verifica cumplimiento antes de cargas productivas.",
+    "rules": [
+      "Respeta robots.txt y límites de rastreo publicados salvo permiso explícito.",
+      "Limita concurrencia y reduce ritmo cuando el servidor devuelva errores.",
+      "Evita datos personales innecesarios; protege lo sensible.",
+      "Cachea con criterio y documenta el origen para equipos analíticos."
+    ]
+  },
+  "footer": {
+    "builtWith": "Hecho con mimo para quienes necesitan datos confiables."
+  }
+}

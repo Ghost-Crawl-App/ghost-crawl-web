@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "title": "GhostCrawl — AI Web Scraping from your terminal",
+    "description": "GhostCrawl turns any website into structured data with AI-assisted scraping. Install locally and scrape with natural-language extraction."
+  },
+  "nav": {
+    "quickStart": "Quick start",
+    "features": "What it does",
+    "useCases": "Use cases",
+    "guidelines": "Guidelines",
+    "github": "View on GitHub"
+  },
+  "hero": {
+    "badge": "Open source AI Web Scraping",
+    "title": "GhostCrawl",
+    "subtitle": "AI-assisted web scraping without leaving your terminal",
+    "description": "GhostCrawl helps you fetch pages, understand structure, and export clean JSON—ideal for research, enrichment pipelines, and automation.",
+    "ctaQuickStart": "Go to Quick Start",
+    "ctaGithub": "View repository on GitHub"
+  },
+  "quickStart": {
+    "title": "Quick start",
+    "step1Title": "Terminal — Step 1",
+    "step1Label": "Install the CLI",
+    "step2": "Step 2:",
+    "step2Command": "ghostcrawl init",
+    "step2Hint": "Configure your environment and credentials.",
+    "step3": "Step 3:",
+    "step3Command": "ghostcrawl https://example.com -md",
+    "step3Hint": "Run a basic scrape with markdown-style output.",
+    "copyCommand": "Copy install command",
+    "copiedCommand": "Copied"
+  },
+  "features": {
+    "title": "What does it do?",
+    "items": [
+      {
+        "title": "Structured extraction",
+        "body": "Turn messy HTML into predictable fields with prompts and schemas you control."
+      },
+      {
+        "title": "Terminal-first workflow",
+        "body": "Stay in the shell: scripts, CI, and local notebooks plug in without a hosted dashboard."
+      },
+      {
+        "title": "Iterative refinement",
+        "body": "Adjust selectors and AI prompts until the payload matches what downstream systems expect."
+      },
+      {
+        "title": "Privacy-conscious runs",
+        "body": "Execute scrapes on your machine when you need air-gapped or compliance-friendly pipelines."
+      }
+    ]
+  },
+  "useCases": {
+    "title": "Use cases",
+    "ecommerce": {
+      "title": "E-commerce catalog scraping",
+      "body": "Collect SKUs, prices, availability, and media URLs across storefronts for monitoring or feeds.",
+      "windowTitle": "Output — Product catalog"
+    },
+    "contacts": {
+      "title": "Website contact intelligence",
+      "body": "Normalize emails, phones, social handles, and addresses from marketing sites or directories.",
+      "windowTitle": "Output — Contact graph"
+    }
+  },
+  "guidelines": {
+    "title": "Responsible scraping",
+    "intro": "Treat sites and people respectfully. Laws and terms vary by jurisdiction—verify compliance before production loads.",
+    "rules": [
+      "Honor robots.txt and published crawl-rate guidance unless you have explicit permission.",
+      "Throttle concurrent requests and back off when servers return errors.",
+      "Avoid collecting personal data you do not need; secure anything sensitive.",
+      "Cache politely and document provenance for downstream analytics teams."
+    ]
+  },
+  "footer": {
+    "builtWith": "Built with care for builders who need trustworthy data."
+  }
+}
